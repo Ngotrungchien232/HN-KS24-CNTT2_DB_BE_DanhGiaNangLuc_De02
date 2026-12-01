@@ -1,8 +1,8 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên: Ngô Trung Chiến 
+Mã sinh viên: HN-K24-040
+Lớp:CNTT2
 
 ## Pha 1 (không dùng AI)
 
